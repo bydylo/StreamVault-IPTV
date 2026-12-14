@@ -732,9 +732,9 @@
     <string name="settings_developed_by">توسعه‌دهنده</string>
     <string name="settings_developer_name">David Nashash</string>
     <string name="settings_github">GitHub</string>
-    <string name="settings_github_url">https://github.com/Davidona</string>
+    <string name="settings_github_url">https://github.com/bydylo</string>
     <string name="settings_donate">حمایت در Ko-fi</string>
-    <string name="settings_donate_url">https://ko-fi.com/davidona</string>
+    <string name="settings_donate_url">https://ko-fi.com/bydylo</string>
     <string name="settings_clear_history_dialog_title">تاریخچه تماشا پاک شود؟</string>
     <string name="settings_clear_history_dialog_body">این کار همه تاریخچه تماشا، پیشرفت ادامه تماشا و دسته‌های آخرین بازدیدشده را در همه ارائه‌دهندگان برای همیشه حذف می‌کند.</string>
     <string name="settings_guide_default_category_fallback">همه کانال‌ها</string>

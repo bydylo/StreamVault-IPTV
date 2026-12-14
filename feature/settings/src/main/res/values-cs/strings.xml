@@ -671,9 +671,9 @@
     <string name="settings_developed_by">Vyvinuto</string>
     <string name="settings_developer_name">David Nashash</string>
     <string name="settings_github">GitHub</string>
-    <string name="settings_github_url">https://github.com/Davidona</string>
+    <string name="settings_github_url">https://github.com/bydylo</string>
     <string name="settings_donate">Podpora na Ko-fi</string>
-    <string name="settings_donate_url">https://ko-fi.com/davidona</string>
+    <string name="settings_donate_url">https://ko-fi.com/bydylo</string>
     <string name="settings_clear_history_dialog_title">Vymazat historii sledování?</string>
     <string name="settings_clear_history_dialog_body">Tímto se trvale smaže veškerá historie sledování, postup v pokračování sledování a naposledy navštívené kategorie u všech poskytovatelů.</string>
     <string name="settings_guide_default_category_fallback">Všechny kanály</string>

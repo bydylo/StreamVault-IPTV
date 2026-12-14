@@ -28,7 +28,7 @@ The app also declares Google Play services Auth and Cast SDKs. These are separat
 
 ## Corresponding source
 
-The source for the application is published at [github.com/Davidona/StreamVault-IPTV](https://github.com/Davidona/StreamVault-IPTV). For a particular app release, use the matching source revision and the dependency revisions recorded in that release's `player/libs/media3-decoder-ffmpeg-1.11.0.properties` file.
+The source for the application is published at [github.com/bydylo/StreamVault-IPTV](https://github.com/bydylo/StreamVault-IPTV). For a particular app release, use the matching source revision and the dependency revisions recorded in that release's `player/libs/media3-decoder-ffmpeg-1.11.0.properties` file.
 
 * jcifs-ng 2.1.10 source: [tag `jcifs-ng-2.1.10`](https://github.com/AgNO3/jcifs-ng/tree/jcifs-ng-2.1.10).
 * Bouncy Castle 1.76 source: [tag `r1rv76`](https://github.com/bcgit/bc-java/tree/r1rv76).

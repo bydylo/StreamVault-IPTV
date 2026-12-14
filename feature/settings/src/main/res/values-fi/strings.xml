@@ -657,9 +657,9 @@
     <string name="settings_developed_by">Kehittäjä</string>
     <string name="settings_developer_name">David Nashash</string>
     <string name="settings_github">GitHub</string>
-    <string name="settings_github_url">https://github.com/Davidona</string>
+    <string name="settings_github_url">https://github.com/bydylo</string>
     <string name="settings_donate">Tuki Ko-fissa</string>
-    <string name="settings_donate_url">https://ko-fi.com/davidona</string>
+    <string name="settings_donate_url">https://ko-fi.com/bydylo</string>
     <string name="settings_clear_history_dialog_title">Tyhjennä katseluhistoria?</string>
     <string name="settings_clear_history_dialog_body">Tämä poistaa pysyvästi kaiken katseluhistorian, jatkaa katselun edistymistä ja viimeksi vierailtuja luokkia kaikilta palveluntarjoajilta.</string>
     <string name="settings_guide_default_category_fallback">Kaikki kanavat</string>

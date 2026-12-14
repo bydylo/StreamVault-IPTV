@@ -653,9 +653,9 @@
     <string name="settings_developed_by">Αναπτύχθηκε από</string>
     <string name="settings_developer_name">David Nashash</string>
     <string name="settings_github">GitHub</string>
-    <string name="settings_github_url">https://github.com/Davidona</string>
+    <string name="settings_github_url">https://github.com/bydylo</string>
     <string name="settings_donate">Υποστήριξη στο Ko-fi</string>
-    <string name="settings_donate_url">https://ko-fi.com/davidona</string>
+    <string name="settings_donate_url">https://ko-fi.com/bydylo</string>
     <string name="settings_clear_history_dialog_title">Να γίνει εκκαθάριση του ιστορικού παρακολούθησης;</string>
     <string name="settings_clear_history_dialog_body">Αυτό θα διαγράψει οριστικά όλο το ιστορικό παρακολούθησης, την πρόοδο συνέχισης παρακολούθησης και τις τελευταίες επισκεφθείσες κατηγορίες σε όλους τους παρόχους.</string>
     <string name="settings_guide_default_category_fallback">Όλα τα Κανάλια</string>

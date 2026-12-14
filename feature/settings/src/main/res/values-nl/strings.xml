@@ -653,9 +653,9 @@
     <string name="settings_developed_by">Ontwikkeld door</string>
     <string name="settings_developer_name">David Nashash</string>
     <string name="settings_github">GitHub</string>
-    <string name="settings_github_url">https://github.com/Davidona</string>
+    <string name="settings_github_url">https://github.com/bydylo</string>
     <string name="settings_donate">Ondersteuning op Ko-fi</string>
-    <string name="settings_donate_url">https://ko-fi.com/davidona</string>
+    <string name="settings_donate_url">https://ko-fi.com/bydylo</string>
     <string name="settings_clear_history_dialog_title">Kijkgeschiedenis wissen?</string>
     <string name="settings_clear_history_dialog_body">Hierdoor wordt de hele kijkgeschiedenis permanent verwijderd, kun je de voortgang blijven bekijken en de laatst bezochte categorieën bij alle providers.</string>
     <string name="settings_guide_default_category_fallback">Alle Zenders</string>

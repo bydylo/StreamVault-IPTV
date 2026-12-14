@@ -653,9 +653,9 @@
     <string name="settings_developed_by">Entwickelt von</string>
     <string name="settings_developer_name">David Nashash</string>
     <string name="settings_github">GitHub</string>
-    <string name="settings_github_url">https://github.com/Davidona</string>
+    <string name="settings_github_url">https://github.com/bydylo</string>
     <string name="settings_donate">Unterstützen auf Ko-fi</string>
-    <string name="settings_donate_url">https://ko-fi.com/davidona</string>
+    <string name="settings_donate_url">https://ko-fi.com/bydylo</string>
     <string name="settings_clear_history_dialog_title">Wiedergabeverlauf löschen?</string>
     <string name="settings_clear_history_dialog_body">Dadurch werden der gesamte Wiedergabeverlauf, der Fortschritt von „Weiter ansehen“ und die zuletzt besuchten Kategorien aller Anbieter dauerhaft gelöscht.</string>
     <string name="settings_guide_default_category_fallback">Alle Sender</string>

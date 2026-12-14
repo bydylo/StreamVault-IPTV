@@ -661,9 +661,9 @@
     <string name="settings_developed_by">Udviklet af</string>
     <string name="settings_developer_name">David Nashash</string>
     <string name="settings_github">GitHub</string>
-    <string name="settings_github_url">https://github.com/Davidona</string>
+    <string name="settings_github_url">https://github.com/bydylo</string>
     <string name="settings_donate">Support på Ko-fi</string>
-    <string name="settings_donate_url">https://ko-fi.com/davidona</string>
+    <string name="settings_donate_url">https://ko-fi.com/bydylo</string>
     <string name="settings_clear_history_dialog_title">Vil du rydde afspilningshistorikken?</string>
     <string name="settings_clear_history_dialog_body">Dette sletter permanent al sehistorik, fortsæt med at se-fremdrift og sidst besøgte kategorier på tværs af alle udbydere.</string>
     <string name="settings_guide_default_category_fallback">Alle kanaler</string>

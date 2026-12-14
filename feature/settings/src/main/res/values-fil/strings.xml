@@ -732,9 +732,9 @@
     <string name="settings_developed_by">Ginawa ni</string>
     <string name="settings_developer_name">David Nashash</string>
     <string name="settings_github">GitHub</string>
-    <string name="settings_github_url">https://github.com/Davidona</string>
+    <string name="settings_github_url">https://github.com/bydylo</string>
     <string name="settings_donate">Suportahan sa Ko-fi</string>
-    <string name="settings_donate_url">https://ko-fi.com/davidona</string>
+    <string name="settings_donate_url">https://ko-fi.com/bydylo</string>
     <string name="settings_clear_history_dialog_title">I-clear ang Watch History?</string>
     <string name="settings_clear_history_dialog_body">Permanenteng tatanggalin nito ang lahat ng watch history, continue watching progress, at huling binisitang kategorya sa lahat ng provider.</string>
     <string name="settings_guide_default_category_fallback">All Channels</string>

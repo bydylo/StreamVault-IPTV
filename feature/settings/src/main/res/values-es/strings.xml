@@ -653,9 +653,9 @@
     <string name="settings_developed_by">Desarrollado por</string>
     <string name="settings_developer_name">David Nashash</string>
     <string name="settings_github">GitHub</string>
-    <string name="settings_github_url">https://github.com/Davidona</string>
+    <string name="settings_github_url">https://github.com/bydylo</string>
     <string name="settings_donate">Soporte en Ko-fi</string>
-    <string name="settings_donate_url">https://ko-fi.com/davidona</string>
+    <string name="settings_donate_url">https://ko-fi.com/bydylo</string>
     <string name="settings_clear_history_dialog_title">¿Borrar historial de visionado?</string>
     <string name="settings_clear_history_dialog_body">Esto eliminará permanentemente todo el historial de visionado, el progreso de continuar viendo y las últimas categorías visitadas de todos los proveedores.</string>
     <string name="settings_guide_default_category_fallback">Todos los canales</string>

@@ -34,7 +34,7 @@ FFmpeg decoder libraries
 License target: GNU Lesser General Public License 2.1 or later, according to the recorded LGPL-compatible build configuration.
 License text: FFmpeg-LGPL-2.1.txt and GPL-2.0.txt.
 Corresponding source: https://github.com/FFmpeg/FFmpeg/tree/ba69be84a1ceabfb39127831ad8da0fd7cb471f3
-The Media3 decoder README at the source revision above describes building the FFmpeg libraries and decoder AAR. Build provenance is recorded at https://github.com/Davidona/StreamVault-IPTV/blob/master/player/libs/media3-decoder-ffmpeg-1.11.0.properties.
+The Media3 decoder README at the source revision above describes building the FFmpeg libraries and decoder AAR. Build provenance is recorded at https://github.com/bydylo/StreamVault-IPTV/blob/master/player/libs/media3-decoder-ffmpeg-1.11.0.properties.
 
 libtorrent4j 2.1.0-38
 License: MIT.
@@ -48,6 +48,6 @@ Corresponding source: https://github.com/arvidn/libtorrent/tree/a01469c8d1f88dd8
 
 The libtorrent notice bundle includes an Apple route.h notice under the Apple Public Source License 2.0. The license text is provided as APSL-2.0.txt.
 
-The source for StreamVault is published at https://github.com/Davidona/StreamVault-IPTV. For detailed source references and rebuild notes, see https://github.com/Davidona/StreamVault-IPTV/blob/master/docs/THIRD-PARTY-LICENSES.md.
+The source for StreamVault is published at https://github.com/bydylo/StreamVault-IPTV. For detailed source references and rebuild notes, see https://github.com/bydylo/StreamVault-IPTV/blob/master/docs/THIRD-PARTY-LICENSES.md.
 
 Native dependencies of libtorrent4j (OpenSSL 3.5.2, Boost 1.89.0 and WebTorrent dependencies): see libtorrent4j-native-NOTICES.txt and the referenced packaged license texts.

@@ -36,7 +36,7 @@ modes, stable selection, and request lifecycle. Emulator checks can confirm requ
 stability; an HDMI-capable physical TV is required to confirm actual nonseamless display switching.
 
 References:
-- https://github.com/Davidona/StreamVault-IPTV/issues/257
+- https://github.com/bydylo/StreamVault-IPTV/issues/257
 - https://developer.android.com/media/optimize/performance/frame-rate
 - https://developer.android.com/reference/android/hardware/display/DisplayManager#getMatchContentFrameRateUserPreference()
 - https://developer.android.com/reference/androidx/media3/exoplayer/ExoPlayer#setVideoChangeFrameRateStrategy(int)

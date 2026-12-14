@@ -653,9 +653,9 @@
     <string name="settings_developed_by">開発者</string>
     <string name="settings_developer_name">David Nashash</string>
     <string name="settings_github">GitHub</string>
-    <string name="settings_github_url">https://github.com/Davidona</string>
+    <string name="settings_github_url">https://github.com/bydylo</string>
     <string name="settings_donate">Ko-fiで支援</string>
-    <string name="settings_donate_url">https://ko-fi.com/davidona</string>
+    <string name="settings_donate_url">https://ko-fi.com/bydylo</string>
     <string name="settings_clear_history_dialog_title">視聴履歴を削除しますか？</string>
     <string name="settings_clear_history_dialog_body">これにより、すべてのプロバイダーの視聴履歴、視聴再開の進行状況、最後に表示したカテゴリが完全に削除されます。</string>
     <string name="settings_guide_default_category_fallback">全チャンネル</string>

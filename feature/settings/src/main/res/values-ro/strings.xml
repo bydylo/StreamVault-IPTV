@@ -663,9 +663,9 @@
     <string name="settings_developed_by">Dezvoltat de</string>
     <string name="settings_developer_name">David Nashash</string>
     <string name="settings_github">GitHub</string>
-    <string name="settings_github_url">https://github.com/Davidona</string>
+    <string name="settings_github_url">https://github.com/bydylo</string>
     <string name="settings_donate">Asistență pe Ko-fi</string>
-    <string name="settings_donate_url">https://ko-fi.com/davidona</string>
+    <string name="settings_donate_url">https://ko-fi.com/bydylo</string>
     <string name="settings_clear_history_dialog_title">Ștergeți istoricul vizionărilor?</string>
     <string name="settings_clear_history_dialog_body">Aceasta va șterge definitiv tot istoricul vizionărilor, va continua să urmăriți progresul și ultimele categorii vizitate de la toți furnizorii.</string>
     <string name="settings_guide_default_category_fallback">Toate Canalele</string>

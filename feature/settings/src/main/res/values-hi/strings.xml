@@ -732,9 +732,9 @@
     <string name="settings_developed_by">डेवलपर</string>
     <string name="settings_developer_name">David Nashash</string>
     <string name="settings_github">GitHub</string>
-    <string name="settings_github_url">https://github.com/Davidona</string>
+    <string name="settings_github_url">https://github.com/bydylo</string>
     <string name="settings_donate">Ko-fi पर सहयोग करें</string>
-    <string name="settings_donate_url">https://ko-fi.com/davidona</string>
+    <string name="settings_donate_url">https://ko-fi.com/bydylo</string>
     <string name="settings_clear_history_dialog_title">देखने का इतिहास साफ़ करें?</string>
     <string name="settings_clear_history_dialog_body">यह सभी प्रोवाइडर का पूरा देखने का इतिहास, देखना जारी रखने की प्रगति और अंतिम बार देखी गई श्रेणियाँ हमेशा के लिए हटा देगा।</string>
     <string name="settings_guide_default_category_fallback">सभी चैनल</string>

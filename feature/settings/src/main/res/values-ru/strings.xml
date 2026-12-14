@@ -665,9 +665,9 @@
     <string name="settings_developed_by">Разработано</string>
     <string name="settings_developer_name">David Nashash</string>
     <string name="settings_github">GitHub</string>
-    <string name="settings_github_url">https://github.com/Davidona</string>
+    <string name="settings_github_url">https://github.com/bydylo</string>
     <string name="settings_donate">Поддержать на Ko-fi</string>
-    <string name="settings_donate_url">https://ko-fi.com/davidona</string>
+    <string name="settings_donate_url">https://ko-fi.com/bydylo</string>
     <string name="settings_clear_history_dialog_title">Очистить историю просмотра?</string>
     <string name="settings_clear_history_dialog_body">Это навсегда удалит всю историю просмотра, прогресс продолжения просмотра и последние посещённые категории у всех провайдеров.</string>
     <string name="settings_guide_default_category_fallback">Все каналы</string>
